@@ -1,0 +1,5 @@
+module.exports = {
+  BCRYPT_SALT_ROUNDS: 12,
+  DEFAULT_PAGE_SIZE: 20,
+  MAX_PAGE_SIZE: 100,
+};
